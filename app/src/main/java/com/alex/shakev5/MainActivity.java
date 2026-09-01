@@ -17,6 +17,7 @@ import android.widget.Toast;
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.content.ContextCompat;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
@@ -134,7 +135,7 @@ public class MainActivity extends AppCompatActivity implements SensorEventListen
         if (magnitude > threshold) {
             btnSession.setBackgroundColor(Color.RED);
         } else {
-            btnSession.setBackgroundColor(Color.parseColor("#6650a4"));
+            btnSession.setBackgroundColor(ContextCompat.getColor(this, R.color.button_default));
         }
     }
 
